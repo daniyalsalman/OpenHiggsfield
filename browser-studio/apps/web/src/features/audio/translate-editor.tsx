@@ -7,7 +7,7 @@ import { useLive } from '../../kit/live.ts';
 import { MediaSlot } from '../../kit/media-pick.tsx';
 import { save, type Media } from '../../kit/media.ts';
 import { askForSource } from '../../kit/studio.ts';
-import { checked, currentTake, languages, newLines, transcribeClip, translateScript, type Line, type Script } from './translate-track.ts';
+import { currentTake, languages, newLines, transcribeClip, translateScript, type Line, type Script } from './translate-track.ts';
 
 export function Listen({ file, label }: { file:Blob; label:string }) {
   const [url,show]=useState('');
